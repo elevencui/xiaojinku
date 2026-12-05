@@ -1,0 +1,19 @@
+{
+  "name": "37.2℃的小金库",
+  "short_name": "37.2℃",
+  "description": "工资分配、月度账本、各平台资产与投资收益，每月看一次就够",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f1e9",
+  "theme_color": "#b3352c",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
